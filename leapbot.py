@@ -108,6 +108,8 @@ def bag_of_words(s,words):
 from requests import Response
 
 
+import utils.transport
+import utils.session
 unique_key = 0
 def chat():
 	unique_key = 0
